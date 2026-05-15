@@ -9,8 +9,9 @@ Thank you for your interest in contributing to the Elyan Labs website! This docu
 git clone https://github.com/Scottcjn/elyan-labs-site.git
 cd elyan-labs-site
 
-# Run locally (if applicable)
-# Open index.html in your browser or serve with a local server
+# Run locally
+python -m http.server 8000
+# Then open http://localhost:8000 in your browser
 ```
 
 ## Making Changes
