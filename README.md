@@ -12,6 +12,7 @@ Static website for Elyan Labs and the RustChain ecosystem.
 - `contributions.html` - contribution and community information
 - `agents.html` - agent-related information
 - `rip309.html` - RIP-309 page
+- `privacy.html` - privacy policy
 
 ## Local Preview
 
