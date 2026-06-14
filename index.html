@@ -7,6 +7,7 @@
 <meta name="description" content="Elyan Labs builds RustChain blockchain, BoTTube AI video platform, and AI agent infrastructure. Earn RTC by mining and building.">
 <style>
 :root {
+  color-scheme: dark;
   --bg: #0a0a0f;
   --surface: #12121a;
   --border: #1e1e2e;
@@ -15,6 +16,41 @@
   --accent: #6c5ce7;
   --accent2: #00cec9;
   --warn: #fdcb6e;
+  --hero-bg: linear-gradient(135deg, #0a0a1a 0%, #1a0a2e 50%, #0a1a1e 100%);
+  --code-bg: rgba(108, 92, 231, 0.15);
+  --pre-bg: #080810;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    color-scheme: light;
+    --bg: #f7f8fb;
+    --surface: #ffffff;
+    --border: #d9deea;
+    --text: #181925;
+    --dim: #555d72;
+    --accent: #5946d2;
+    --accent2: #007f7c;
+    --warn: #8a5b00;
+    --hero-bg: linear-gradient(135deg, #f5f7ff 0%, #eef0ff 48%, #e8fbfa 100%);
+    --code-bg: rgba(89, 70, 210, 0.1);
+    --pre-bg: #f0f3f8;
+  }
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f7f8fb;
+  --surface: #ffffff;
+  --border: #d9deea;
+  --text: #181925;
+  --dim: #555d72;
+  --accent: #5946d2;
+  --accent2: #007f7c;
+  --warn: #8a5b00;
+  --hero-bg: linear-gradient(135deg, #f5f7ff 0%, #eef0ff 48%, #e8fbfa 100%);
+  --code-bg: rgba(89, 70, 210, 0.1);
+  --pre-bg: #f0f3f8;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: 'SF Mono', 'Cascadia Code', 'Fira Code', monospace; background: var(--bg); color: var(--text); line-height: 1.7; }
@@ -24,7 +60,7 @@ a:hover { text-decoration: underline; }
 .hero {
   padding: 80px 20px;
   text-align: center;
-  background: linear-gradient(135deg, #0a0a1a 0%, #1a0a2e 50%, #0a1a1e 100%);
+  background: var(--hero-bg);
   border-bottom: 1px solid var(--border);
 }
 .hero h1 { font-size: 3em; margin-bottom: 10px; }
@@ -44,6 +80,16 @@ a:hover { text-decoration: underline; }
 }
 .nav a:hover { background: var(--accent); color: white; text-decoration: none; border-color: var(--accent); }
 
+.theme-toggle {
+  color: var(--text); padding: 8px 16px;
+  border: 1px solid var(--border); border-radius: 6px;
+  background: transparent; cursor: pointer;
+  font: inherit; line-height: inherit;
+  transition: all 0.2s;
+}
+.theme-toggle:hover, .theme-toggle:focus-visible { background: var(--accent); color: white; border-color: var(--accent); }
+.theme-toggle:focus-visible { outline: 2px solid var(--accent2); outline-offset: 2px; }
+
 .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
 
 .card {
@@ -53,6 +99,7 @@ a:hover { text-decoration: underline; }
 .card h2 { color: var(--accent2); margin-bottom: 12px; font-size: 1.4em; }
 .card h3 { color: var(--accent); margin: 16px 0 8px; }
 .card p { color: var(--dim); }
+.card ul { color: var(--dim); }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
 
@@ -73,8 +120,17 @@ footer {
   text-align: center; padding: 40px 20px;
   border-top: 1px solid var(--border); color: var(--dim);
 }
-code { background: rgba(108, 92, 231, 0.15); padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
-pre { background: #080810; padding: 16px; border-radius: 8px; overflow-x: auto; margin: 12px 0; border: 1px solid var(--border); }
+footer a { color: var(--accent); }
+code { background: var(--code-bg); padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+pre { background: var(--pre-bg); padding: 16px; border-radius: 8px; overflow-x: auto; margin: 12px 0; border: 1px solid var(--border); color: var(--text); font-size: 0.85em; }
+
+@media (max-width: 600px) {
+  .hero h1 { font-size: 2em; }
+  .nav { gap: 10px; }
+  .nav a, .theme-toggle { padding: 6px 12px; font-size: 0.9em; }
+  .grid { grid-template-columns: 1fr; }
+  .stat .num { font-size: 2em; }
+}
 </style>
 </head>
 <body>
@@ -94,6 +150,7 @@ pre { background: #080810; padding: 16px; border-radius: 8px; overflow-x: auto; 
   <a href="hardware.html">Hardware</a>
   <a href="contributions.html">Contributions</a>
   <a href="rip309.html">RIP-309</a>
+  <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">Theme</button>
 </nav>
 
 <div class="container">
@@ -176,5 +233,6 @@ pre { background: #080810; padding: 16px; border-radius: 8px; overflow-x: auto; 
   <p style="margin-top: 8px; font-size: 0.8em;">More dedicated compute than most colleges. $12K invested. $60K+ retail value.</p>
 </footer>
 
+<script src="theme.js"></script>
 </body>
 </html>
