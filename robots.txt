@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://elyanlabs.ai/sitemap.xml
+Sitemap: https://elyanlabs.ai/sitemap-index.xml
 
 # Crawl-delay for politeness
 Crawl-delay: 5
