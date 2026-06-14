@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search - Elyan Labs</title>
+<meta name="description" content="Search Elyan Labs pages for RustChain, BoTTube, agents, hardware, bounties, and services.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hero">
+  <h1><span>Site</span> Search</h1>
+  <p>Find Elyan Labs pages about RustChain, BoTTube, agents, hardware, bounties, and services.</p>
+</div>
+
+<nav class="nav">
+  <a href="index.html">Home</a>
+  <a href="search.html">Search</a>
+  <a href="services.html">Services</a>
+  <a href="rustchain.html">RustChain</a>
+  <a href="bottube.html">BoTTube</a>
+  <a href="bounties.html">Bounties</a>
+  <a href="agents.html">Our Agents</a>
+  <a href="hardware.html">Hardware</a>
+  <a href="contributions.html">Contributions</a>
+  <a href="rip309.html">RIP-309</a>
+</nav>
+
+<main class="container">
+  <section class="card search-panel">
+    <label for="site-search">Search pages</label>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Try RustChain, BoTTube, RIP-309, privacy">
+    <p id="search-count" class="search-count">Type to search the site</p>
+  </section>
+
+  <section id="search-results" class="search-results" aria-live="polite"></section>
+</main>
+
+<footer>
+  <p><a href="index.html">Elyan Labs</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
+  <p style="margin-top: 8px;">Built by Elyan Labs &middot; powered by Elyan-class agents</p>
+</footer>
+
+<script src="search-data.js"></script>
+<script src="search.js"></script>
+</body>
+</html>

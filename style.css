@@ -77,3 +77,43 @@ pre { background: #080810; padding: 16px; border-radius: 8px; overflow-x: auto; 
   .grid { grid-template-columns: 1fr; }
   .stat .num { font-size: 2em; }
 }
+
+.search-panel label {
+  display: block;
+  color: var(--accent2);
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.search-panel input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: #080810;
+  color: var(--text);
+  font: inherit;
+}
+.search-panel input:focus {
+  outline: 2px solid var(--accent2);
+  outline-offset: 2px;
+}
+.search-count,
+.search-empty,
+.search-snippet {
+  color: var(--dim);
+}
+.search-result {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+.search-result h2 {
+  font-size: 1.2em;
+  margin-bottom: 8px;
+}
+.search-result p {
+  color: var(--dim);
+  margin-top: 8px;
+}
